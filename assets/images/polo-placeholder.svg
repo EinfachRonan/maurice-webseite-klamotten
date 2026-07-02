@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Boxy polo placeholder</title>
+  <desc id="desc">Abstract boxy polo product placeholder</desc>
+  <rect width="900" height="1200" fill="#d5cec2"/>
+  <path d="M240 260h420l95 155v425H145V415l95-155Z" fill="#38342f"/>
+  <path d="M360 260h180l-90 110-90-110Z" fill="#ece7df"/>
+  <rect x="433" y="368" width="34" height="110" rx="17" fill="#ece7df"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Track jacket placeholder</title>
+  <desc id="desc">Abstract track jacket product placeholder</desc>
+  <rect width="900" height="1200" fill="#6a665f"/>
+  <path d="M305 230h290l130 175v465H175V405l130-175Z" fill="#111111"/>
+  <rect x="438" y="230" width="24" height="640" fill="#d8d0c5"/>
+  <rect x="200" y="430" width="110" height="26" rx="13" fill="#d8d0c5"/>
+  <rect x="590" y="430" width="110" height="26" rx="13" fill="#d8d0c5"/>
+</svg>

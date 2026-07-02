@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Detail placeholder</title>
+  <desc id="desc">Abstract fabric detail placeholder image</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8d0c5"/>
+      <stop offset="100%" stop-color="#57524a"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <path d="M120 720c140-280 250-440 410-440s210 180 250 340" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M80 660c150-170 250-270 420-270 90 0 160 30 250 110" fill="none" stroke="rgba(16,16,16,0.28)" stroke-width="26" stroke-linecap="round"/>
+</svg>

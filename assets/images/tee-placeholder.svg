@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Oversized tee placeholder</title>
+  <desc id="desc">Abstract oversized tee product placeholder</desc>
+  <rect width="900" height="1200" fill="#8d877e"/>
+  <rect x="185" y="210" width="530" height="720" rx="80" fill="#1a1a1a"/>
+  <path d="M225 250l-110 120 110 90M675 250l110 120-110 90" fill="none" stroke="#1a1a1a" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

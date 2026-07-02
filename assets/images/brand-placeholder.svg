@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" role="img" aria-labelledby="title desc">
+  <title id="title">Brand placeholder</title>
+  <desc id="desc">Abstract brand story placeholder image</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0f0f"/>
+      <stop offset="100%" stop-color="#726c63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1400" fill="url(#bg)"/>
+  <rect x="400" y="180" width="360" height="900" rx="160" fill="rgba(255,255,255,0.14)"/>
+  <rect x="470" y="280" width="220" height="380" rx="90" fill="rgba(16,16,16,0.58)"/>
+  <rect x="330" y="1110" width="540" height="10" fill="rgba(255,255,255,0.3)"/>
+</svg>
